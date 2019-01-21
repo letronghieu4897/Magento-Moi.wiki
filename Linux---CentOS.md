@@ -2,7 +2,7 @@
 # Linux Server
 ### [Go Footer](#footer)
 - **[1.Setup Server](#1-setup-server)**
-***
+*****
 
 ## 1. Setup Server
 ### [Go Header](#linux-server)
