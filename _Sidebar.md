@@ -1,5 +1,5 @@
 [**I.Linux CentOS**](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS)
-- **[1. Change user](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#1-change-user)**
+- **[1. Setup Server](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#1-setup-server)**
 
 [**II.System**](https://github.com/letronghieu4897/Magento-Moi/wiki/System) 
 
