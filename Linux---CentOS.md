@@ -94,9 +94,21 @@ Link in document
 - In www.conf of nginx add upstream fastcgi_backend { server 127.0.0.1:9000;}
 
 - In nginx.conf.sample [In root of source magento]
-	- change fast_pass fastcgi_backend
-_
+	- change fast_pass fastcgi_backend=
+```
 
+### 11. Fix Session 
+```php
+Exception #0 (Exception): Warning: SessionHandler::read(): open(/var/lib/php/session/sess_c1qi0gaoj25njvfbt92lee4ao6, O_RDWR) failed: No such file or directory (2) in /var/www/magento2/vendor/magento/framework/Session/SaveHandler/Native.php on line 22
+
+-  session.save_path = "/var/lib/php/session" [In php.ini]
+
+
+-  'session' => [
+        'save' => 'files',
+        'save_path' => '/var/lib/php/session',
+    ],
+[In app/etc/env.php]
 ```
 
 # Footer
