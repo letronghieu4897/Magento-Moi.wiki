@@ -1,7 +1,9 @@
 ![CentOS](https://theta.vn/sites/theta.vn/files/user/LangPham/Centos-logo.png)
 # Linux Server
 ### [Go Footer](#footer)
+
 - **[1.Setup Server](#1-setup-server)**
+- **[2.Permission](#2-permission)**
 *****
 
 ## 1. Setup Server
@@ -211,6 +213,31 @@ location ~ ^/setup/index.php {
         include        fastcgi_params;
     }
 
+```
+
+## 2. Permission
+### 1. Read permission 
+```php
+-rw-r--r-- : - rw- r-- r-- 
+
+-	: type file 
+rw- : user
+r-- : group
+r-e : other
+
+r : 4 
+w : 2
+e : 1
+- : 0
+```
+
+### 2. Command line set permission
+```php
+$ chmod -R 755 ./  
+[755 is 
+user  	: 7		= 	4 + 2 + 1 	= rwe
+group 	: 5		= 	4 + 1		= r-e
+other 	: 5		=	4 + 1		= r-e
 ```
 # Footer
 ### [Go Header](#linux-server)
