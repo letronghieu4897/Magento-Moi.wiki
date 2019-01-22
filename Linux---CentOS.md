@@ -91,6 +91,8 @@ Link in document
 ``` 
 ### 10. Fix 403 
 ```php
+- In nginx.conf.sample : INSERT <fastcgi_split_path_info ^(/update/index.php)(/.+)$;>
+
 - In www.conf of nginx add upstream fastcgi_backend { server 127.0.0.1:9000;}
 
 - In nginx.conf.sample [In root of source magento]
