@@ -7,9 +7,27 @@
 ## 1. Setup Server
 ### [Go Header](#linux-server)
 ### 1. Boot firmware 
+- Legacy BIOS (Basic Input Output System)
+	- System software 
+	- Check hardwares before power on 
+	- Support only MBR
 
+- UEFI (Unified Extensible Firmware Inter)
+	- Be used to connect software and OS
+	- Similar Legacy BIOS 
+	- Faster than Legacy BIOS
+	- Support 
+		- MBR : old (Master Boot Record)
+		- GDT : new (GUID Partition Table)
+
+- MBR and GDT can be convert each others but BIOS and UEFI is not.
 ### 2. Virtual Machine
-
+- CD/DVD 
+	- Bus type : Transport between hardware of computer to other computer
+		- SCSI : small computer system interface 
+		- IDE
+		- SATA
+	- That are card interface is used to connect hardware.
 ### 3. Network and Setup Tools
 ```php
 1. $ **nmtui** 
