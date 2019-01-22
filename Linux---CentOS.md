@@ -42,9 +42,32 @@
 
 ### 5. Install php72
 ```php
-In document
+PREREQUISITES=============================================================
 
-1. 
+1. yum update
+
+2. yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+
+3. yum install yum-utils
+
+4. yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
+
+5. yum-config-manager --enable remi-php72
+
+INSTALL PHP72=============================================================
+
+1. yum install php72 php72-php-fpm php72-php-mysqlnd php72-php-opcache php72-php-xml php72-php-xmlrpc php72-php-gd php72-php-mbstring php72-php-json
+
+2. php72 -v
+
+3. /etc/opt/remi/php72/php.ini : Check file.
+
+AFTER INSTALL=============================================================
+
+1. Install missing extension 
+	- sudo yum search php-<extension>
+	- sudo yum install php-<extension>
+Or	- sudo yum install php72-php-<extension>
 
 ```
 ### 6. Install Magento 
@@ -60,9 +83,24 @@ In document
 		- yum search php-<extension>
 ```
 
-### 7. Install Mysql 
+### [7. Install Mysql](https://www.tecmint.com/install-latest-mysql-on-rhel-centos-and-fedora/)
 ```php
-Link in document
+BEFORE INSTALL=============================================================
+
+1. wget https://repo.mysql.com/mysql80-community-release-el7-1.noarch.rpm
+
+2. yum localinstall mysql80-community-release-el7-1.noarch.rpm
+
+3. yum repolist enabled | grep "mysql.*-community.*"
+
+4. yum install mysql-community-server
+
+5. yum-config-manager --disable mysql57-community
+
+6. systemctl start mysqld.
+
+AFTER INSTALL=============================================================
+
 1. Change validate for password
 	- SHOW VARIABLES LIKE 'validate_password%'; [In mysql]
 	- SET GLOBAL validate_pa...... = 0; [disbale]
