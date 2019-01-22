@@ -150,8 +150,13 @@ Exception #0 (Exception): Warning: SessionHandler::read(): open(/var/lib/php/ses
     ],
 [In app/etc/env.php]
 ```
+### 12. Install Sample Data 
+```bash
+$ php72 <your Magento install dir>/bin/magento sampledata:deploy
+```
+### 13. Create account Magento to get access key
 
-### 12. Code 
+### 14. Code 
 ```php 
 $PATH : /etc/nginx/conf.d/<caomoi>.conf
 
