@@ -151,5 +151,43 @@ Exception #0 (Exception): Warning: SessionHandler::read(): open(/var/lib/php/ses
 [In app/etc/env.php]
 ```
 
+### 12. Code 
+```php 
+$PATH : /etc/nginx/conf.d/<caomoi>.conf
+
+upstream fastcgi_backend {
+    # socket
+    # server unix:/var/run/php5-fpm.sock;
+    # server   unix:/var/run/php/php7.0-fpm.sock;
+    # use tcp connection
+    server  127.0.0.1:9000;
+}
+server {
+
+     listen 80;
+     server_name caomoi.local www.caomoi.local;
+     set $MAGE_ROOT /usr/share/nginx/html/caomoi;
+     include /usr/share/nginx/html/caomoi/nginx.conf.sample;
+ }    
+```
+
+```php
+nginx.conf.sample
+
+location ~ ^/setup/index.php {
+        fastcgi_split_path_info ^(.+?\.php)(/.*)$;
+        fastcgi_pass   127.0.0.1:9000;
+
+        fastcgi_param  PHP_FLAG  "session.auto_start=off \n suhosin.session.cryptua=off";
+        fastcgi_param  PHP_VALUE "memory_limit=756M \n max_execution_time=600";
+        fastcgi_read_timeout 600s;
+        fastcgi_connect_timeout 600s;
+
+        fastcgi_index  index.php;
+        fastcgi_param  SCRIPT_FILENAME  $document_root$fastcgi_script_name;
+        include        fastcgi_params;
+    }
+
+```
 # Footer
 ### [Go Header](#linux-server)
