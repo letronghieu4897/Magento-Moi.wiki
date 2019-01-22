@@ -215,8 +215,15 @@ location ~ ^/setup/index.php {
 
 ```
 
+### 15. Error : Invalid security or form key. Please refresh the page.
+```php
+$ sudo vim /etc/opt/remi/php72/php.ini
+
+INSERT max_input_vars = 5000
+
 ## 2. Permission
 ### 1. Read permission 
+
 ```php
 -rw-r--r-- : - rw- r-- r-- 
 
