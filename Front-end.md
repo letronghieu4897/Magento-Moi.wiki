@@ -29,7 +29,7 @@ STEP BY STEP
 
 1. theme.xml	 		: To declare new custom theme for system. 
 2. registration.php		: To register component of custom theme.
-
+3. composer.json 		: To Dependency , Manage install/update.
 ```
 
 ### 1. theme.xml
@@ -242,7 +242,32 @@ private static $paths = [
 self::$paths[$type][$componentName] = str_replace('\\', '/', $path);
 
 Change '/' to '\' for $path get from registration.php store data to $paths to register to system new theme. 
+```
 
+### 3. composer.json
+```json
+composer.json
+================================================================================================
+{
+  "name": "Caomoi/moiThemeTwo",
+  "description": "N/A",
+  "require": {
+    "php": "~5.5.0|~5.6.0|~7.0.0",
+    "magento/theme-frontend-blank": "100.0.*",
+    "magento/framework": "100.0.*"
+  },
+  "type": "magento2-theme",
+  "version": "100.0.1",
+  "license": [
+    "OSL-3.0",
+    "AFL-3.0"
+  ],
+  "autoload": {
+    "files": [
+      "registration.php"
+    ]
+  }
+}
 ```
 # Footer
 ### [Go Header](#front-end)
