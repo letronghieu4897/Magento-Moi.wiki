@@ -7,6 +7,8 @@
 
 [**IV.Front-end**](https://github.com/letronghieu4897/Magento-Moi/wiki/Front-end) 
 - **[1. Storefront Theme ](https://github.com/letronghieu4897/Magento-Moi/wiki/Front-end#1-storefront-theme)**
+- **[2. XML](https://github.com/letronghieu4897/Magento-Moi/wiki/Front-end#2-xml)**
+- **[3. XSD](https://github.com/letronghieu4897/Magento-Moi/wiki/Front-end#3-xsd)**
 
 [**V.Back-end**](https://github.com/letronghieu4897/Magento-Moi/wiki/Back-end) 
 
