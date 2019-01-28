@@ -6,7 +6,8 @@
 [**III.Admin Site**](https://github.com/letronghieu4897/Magento-Moi/wiki/Admin-Site) 
 
 [**IV.Front-end**](https://github.com/letronghieu4897/Magento-Moi/wiki/Front-end) 
-- **[1. ]()**
+- **[1. Storefront Theme ](https://github.com/letronghieu4897/Magento-Moi/wiki/Front-end#1-storefront-theme)**
+
 [**V.Back-end**](https://github.com/letronghieu4897/Magento-Moi/wiki/Back-end) 
 
 [**VI.MAC**](https://github.com/letronghieu4897/Magento-Moi/wiki/MAC)
