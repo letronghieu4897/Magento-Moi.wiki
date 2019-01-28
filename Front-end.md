@@ -2,7 +2,8 @@
 # Front-end
 ### [Go Footer](#footer)
 - **[1.Storefront Theme](#1-storefront-theme)**
-
+- **[2.XML : eXtensible Markup Language.](#2-xml)**
+- **[3.XSD : XML Schema Definition.](#3-xsd)**
 *********
 
 ## 1. Storefront Theme
@@ -293,190 +294,12 @@ composer.json
                 <width>240</width>
                 <height>300</height>
             </image>
-            <image id="cart_page_product_thumbnail" type="small_image">
-                <width>110</width>
-                <height>160</height>
-            </image>
-            <image id="category_page_grid" type="small_image">
-                <width>240</width>
-                <height>300</height>
-            </image>
-            <image id="category_page_list" type="small_image">
-                <width>240</width>
-                <height>300</height>
-            </image>
-            <image id="customer_account_my_tags_tag_view" type="small_image">
-                <width>100</width>
-                <height>100</height>
-            </image>
-            <image id="customer_account_product_review_page" type="image">
-                <width>285</width>
-                <height>285</height>
-            </image>
-            <image id="customer_shared_wishlist" type="small_image">
-                <width>113</width>
-                <height>113</height>
-            </image>
-            <image id="gift_messages_checkout_small_image" type="small_image">
-                <width>75</width>
-                <height>75</height>
-            </image>
-            <image id="gift_messages_checkout_thumbnail" type="thumbnail">
-                <width>100</width>
-                <height>100</height>
-            </image>
-            <image id="mini_cart_product_thumbnail" type="thumbnail">
-                <width>78</width>
-                <height>78</height>
-            </image>
-            <image id="new_products_content_widget_grid" type="small_image">
-                <width>240</width>
-                <height>300</height>
-            </image>
-            <image id="new_products_content_widget_list" type="small_image">
-                <width>270</width>
-                <height>270</height>
-            </image>
-            <image id="new_products_images_only_widget" type="small_image">
-                <width>78</width>
-                <height>78</height>
-            </image>
-            <image id="product_base_image" type="image">
-                <width>265</width>
-                <height>265</height>
-            </image>
-            <image id="product_comparison_list" type="small_image">
-                <width>140</width>
-                <height>140</height>
-            </image>
-            <image id="product_page_image_large" type="image"/>
-            <image id="product_page_image_medium" type="image">
-                <width>700</width>
-                <height>700</height>
-            </image>
-            <image id="product_page_image_small" type="thumbnail">
-                <width>90</width>
-                <height>90</height>
-            </image>
-            <image id="product_swatch_image_large" type="image"/>
-            <image id="product_swatch_image_medium" type="image">
-                <width>240</width>
-                <height>300</height>
-            </image>
-            <image id="product_swatch_image_small" type="thumbnail">
-                <width>88</width>
-                <height>110</height>
-            </image>
-            <image id="product_page_main_image" type="image">
-                <width>700</width>
-                <height>700</height>
-            </image>
-            <image id="product_page_main_image_default" type="image">
-                <width>700</width>
-                <height>700</height>
-            </image>
-            <image id="product_page_more_views" type="thumbnail">
-                <width>90</width>
-                <height>90</height>
-            </image>
-            <image id="product_stock_alert_email_product_image" type="small_image">
-                <width>76</width>
-                <height>76</height>
-            </image>
-            <image id="product_small_image" type="small_image">
-                <width>135</width>
-                <height>135</height>
-            </image>
-            <image id="product_thumbnail_image" type="thumbnail">
-                <width>75</width>
-                <height>75</height>
-            </image>
-            <image id="recently_compared_products_grid_content_widget" type="small_image">
-                <width>240</width>
-                <height>300</height>
-            </image>
-            <image id="recently_compared_products_images_names_widget" type="thumbnail">
-                <width>75</width>
-                <height>90</height>
-            </image>
-            <image id="recently_compared_products_images_only_widget" type="thumbnail">
-                <width>76</width>
-                <height>76</height>
-            </image>
-            <image id="recently_compared_products_list_content_widget" type="small_image">
-                <width>270</width>
-                <height>207</height>
-            </image>
-            <image id="recently_viewed_products_grid_content_widget" type="small_image">
-                <width>240</width>
-                <height>300</height>
-            </image>
-            <image id="recently_viewed_products_images_names_widget" type="small_image">
-                <width>75</width>
-                <height>90</height>
-            </image>
-            <image id="recently_viewed_products_images_only_widget" type="small_image">
-                <width>76</width>
-                <height>76</height>
-            </image>
-            <image id="recently_viewed_products_list_content_widget" type="small_image">
-                <width>270</width>
-                <height>270</height>
-            </image>
-            <image id="related_products_list" type="small_image">
-                <width>140</width>
-                <height>140</height>
-            </image>
-            <image id="review_page_product_image" type="small_image">
-                <width>285</width>
-                <height>285</height>
-            </image>
-            <image id="rss_thumbnail" type="thumbnail">
-                <width>75</width>
-                <height>75</height>
-            </image>
-            <image id="sendfriend_small_image" type="small_image">
-                <width>75</width>
-                <height>75</height>
-            </image>
-            <image id="shared_wishlist_email" type="small_image">
-                <width>135</width>
-                <height>135</height>
-            </image>
-            <image id="side_column_widget_product_thumbnail" type="thumbnail">
-                <width>75</width>
-                <height>90</height>
-            </image>
-            <image id="upsell_products_list" type="small_image">
-                <width>140</width>
-                <height>140</height>
-            </image>
-            <image id="wishlist_sidebar_block" type="thumbnail">
-                <width>75</width>
-                <height>90</height>
-            </image>
-            <image id="wishlist_small_image" type="small_image">
-                <width>113</width>
-                <height>113</height>
-            </image>
-            <image id="wishlist_thumbnail" type="small_image">
-                <width>240</width>
-                <height>300</height>
-            </image>
         </images>
     </media>
     <vars module="Magento_Catalog">
 
         <!-- Gallery and magnifier theme settings. Start -->
         <var name="gallery">
-            <var name="nav">thumbs</var> <!-- Gallery navigation style (false/thumbs/dots) -->
-            <var name="loop">true</var> <!-- Gallery navigation loop (true/false) -->
-            <var name="keyboard">true</var> <!-- Turn on/off keyboard arrows navigation (true/false) -->
-            <var name="arrows">true</var> <!-- Turn on/off arrows on the sides preview (true/false) -->
-            <var name="caption">false</var> <!-- Display alt text as image title (true/false) -->
-            <var name="allowfullscreen">true</var> <!-- Turn on/off fullscreen (true/false) -->
-            <var name="navdir">horizontal</var> <!-- Sliding direction of thumbnails (horizontal/vertical) -->
-            <var name="navarrows">true</var> <!-- Turn on/off on the thumbs navigation sides arrows(true/false) -->
             <var name="navtype">slides</var> <!-- Sliding type of thumbnails (slides/thumbs) -->
             <var name="transition">
                 <var name="effect">slide</var> <!-- Sets transition effect for slides changing (slide/crossfade/dissolve) -->
@@ -499,11 +322,6 @@ composer.json
         <var name="magnifier">
             <var name="fullscreenzoom">20</var>  <!-- Zoom for fullscreen (integer)-->
             <var name="top"></var> <!-- Top position of magnifier -->
-            <var name="left"></var> <!-- Left position of magnifier -->
-            <var name="width"></var> <!-- Width of magnifier block -->
-            <var name="height"></var> <!-- Height of magnifier block -->
-            <var name="eventType">hover</var> <!-- Action that atcivates zoom (hover/click) -->
-            <var name="enabled">false</var> <!-- Turn on/off magnifier (true/false) -->
         </var>
 
         <var name="breakpoints">
@@ -537,52 +355,6 @@ composer.json
     </vars>
     <exclude>
         <item type="file">Lib::jquery/jquery.min.js</item>
-        <item type="file">Lib::jquery/jquery-ui-1.9.2.js</item>
-        <item type="file">Lib::jquery/jquery.details.js</item>
-        <item type="file">Lib::jquery/jquery.details.min.js</item>
-        <item type="file">Lib::jquery/jquery.hoverIntent.js</item>
-        <item type="file">Lib::jquery/colorpicker/js/colorpicker.js</item>
-        <item type="file">Lib::requirejs/require.js</item>
-        <item type="file">Lib::requirejs/text.js</item>
-        <item type="file">Lib::date-format-normalizer.js</item>
-        <item type="file">Lib::legacy-build.min.js</item>
-        <item type="file">Lib::mage/captcha.js</item>
-        <item type="file">Lib::mage/dropdown_old.js</item>
-        <item type="file">Lib::mage/list.js</item>
-        <item type="file">Lib::mage/loader_old.js</item>
-        <item type="file">Lib::mage/webapi.js</item>
-        <item type="file">Lib::mage/zoom.js</item>
-        <item type="file">Lib::mage/translate-inline-vde.js</item>
-        <item type="file">Lib::mage/requirejs/mixins.js</item>
-        <item type="file">Lib::mage/requirejs/static.js</item>
-        <item type="file">Magento_Customer::js/zxcvbn.js</item>
-        <item type="file">Magento_Catalog::js/zoom.js</item>
-        <item type="file">Magento_Ui::js/lib/step-wizard.js</item>
-        <item type="file">Magento_Ui::js/form/element/ui-select.js</item>
-        <item type="file">Magento_Ui::js/form/element/file-uploader.js</item>
-        <item type="file">Magento_Ui::js/form/components/insert.js</item>
-        <item type="file">Magento_Ui::js/form/components/insert-listing.js</item>
-        <item type="directory">Magento_Ui::js/timeline</item>
-        <item type="directory">Magento_Ui::js/grid</item>
-        <item type="directory">Magento_Ui::js/dynamic-rows</item>
-        <item type="directory">Magento_Ui::templates/timeline</item>
-        <item type="directory">Magento_Ui::templates/grid</item>
-        <item type="directory">Magento_Ui::templates/dynamic-rows</item>
-        <item type="directory">Magento_Swagger::swagger-ui</item>
-        <item type="directory">Lib::modernizr</item>
-        <item type="directory">Lib::tiny_mce</item>
-        <item type="directory">Lib::varien</item>
-        <item type="directory">Lib::jquery/editableMultiselect</item>
-        <item type="directory">Lib::jquery/jstree</item>
-        <item type="directory">Lib::jquery/fileUploader</item>
-        <item type="directory">Lib::css</item>
-        <item type="directory">Lib::lib</item>
-        <item type="directory">Lib::extjs</item>
-        <item type="directory">Lib::prototype</item>
-        <item type="directory">Lib::scriptaculous</item>
-        <item type="directory">Lib::less</item>
-        <item type="directory">Lib::mage/adminhtml</item>
-        <item type="directory">Lib::mage/backend</item>
     </exclude>
 </view>
 ```
@@ -729,5 +501,96 @@ composer.json
 </xs:schema>
 
 ```
+
+
+## 2. XML
+### [Go Header](#front-end)
+```diff
++ USE XML to transfer data. You want to send data from server to client, but you don't need to send layout as HTML. You can use XML. 
+```
+```xml
+<?xml version="1.0"?>
+<note>
+  <to id="attribute">Tove</to>
+  <from>Jani</from>
+</note>
+```
+
+## 3. XSD
+### [Go Header](#front-end)
+```xsd
+SCHEMA 
+======================================================================================================
+<?xml version="1.0"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+targetNamespace="https://www.w3schools.com"
+xmlns="https://www.w3schools.com"
+elementFormDefault="qualified">
+
+<xs:element name="note">
+  <xs:complexType>
+    <xs:sequence>
+      <xs:element name="to" type="xs:string"/>
+      <xs:element name="from" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+</xs:element>
+
+</xs:schema>
+```
+
+### Reference to XSD
+```xml
+<?xml version="1.0"?>
+
+<note
+xmlns="https://www.w3schools.com"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="https://www.w3schools.com/xml/note.xsd">
+
+OR
+
+xsi:noNamespaceSchemaLocation="urn:magento:framework:Config/etc/theme.xsd>
+
+  <to>Tove</to>
+  <from>Jani</from>
+  <heading>Reminder</heading>
+  <body>Don't forget me this weekend!</body>
+</note>
+```
+
+```diff
+- urn:magento:framework:Config/etc/theme.xsd
+
+urn:magento = = = = = = = = = URN identifier
+framework 	= = = = = = = = = reference type identifier
+Config/etc/theme.xsd  = = = = path to framework's directory.
+```
+
+### XSD in MAGENTO
+```php
+- Magento support 2 types 
+	+ Module XSD
+	+ Framework XSD
+
+Module XSD 		: urn:magento:module:Magento_Flow:flows/content.xsd
+	- urn:magento 		= = = = = = is the URN identifier
+	- module 			= = = = = = is the reference type identifier
+	- Magento_Flow 		= = = = = = is the name of the module. This must be exactly the same as the module specified by ComponentRegistrar in the registration.php file.
+	- flows/content.xsd = = = = = = is the relative path to the module’s directory.
+
+Framework XSD 	: urn:magento:framework:Api/etc/extension_attributes.xsd
+	- urn:magento 		= = = = = = is the URN identifier
+	- framework 		= = = = = = is the reference type identifier. You can also add additional framework libraries as separate components with framework-<sub-name>
+	- Api/etc/extension_attributes.xsd = = = = = = is the relative path to the framework’s directory.
+```
+
+### Element XSD
+```php
+1. <xs:complexType> 	= = = = = = = element contain elements and/or attributes
+2. <xs:sequence>		= = = = = = = element appears sequentially
+3. <xs:choice>			= = = = = = = allow only one of all element declared in <choice> container.
+```
+
 # Footer
 ### [Go Header](#front-end)
