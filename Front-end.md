@@ -2,8 +2,10 @@
 # Front-end
 ### [Go Footer](#footer)
 - **[1.Storefront Theme](#1-storefront-theme)**
-- **[2.XML : eXtensible Markup Language.](#2-xml)**
-- **[3.XSD : XML Schema Definition.](#3-xsd)**
+	- **[2.XML : eXtensible Markup Language.](#2-xml)**
+	- **[3.XSD : XML Schema Definition.](#3-xsd)**
+	- **[4.Locate : Templates, Layouts, styles](#4-locate)**
+	- **[5.Theme structure](#5-theme-structure)**
 *********
 
 ## 1. Storefront Theme
@@ -34,7 +36,7 @@ STEP BY STEP
 4. etc/view.xml			: Configuration file.
 ```
 
-### 1. theme.xml
+### 1 theme.xml
 ```xml
 theme.xml
 ================================================================================================
@@ -588,9 +590,121 @@ Framework XSD 	: urn:magento:framework:Api/etc/extension_attributes.xsd
 ### Element XSD
 ```php
 1. <xs:complexType> 	= = = = = = = element contain elements and/or attributes
+
 2. <xs:sequence>		= = = = = = = element appears sequentially
+
 3. <xs:choice>			= = = = = = = allow only one of all element declared in <choice> container.
+
+4. <xs:annotation> 		= = = = = = = comments 
+├── 5. <xs:documentation> 	= = = = = = = inside <annotation> to input text 
+
+6. <xs:key>				= = = = = = = specify an attribute or element value as a key (unique, non-nullable and always presents)
+
+7. <xs:selector>		= = = = = = = select a set of elements for an identity constraint
+
+8. <xs:field>			= = = = = = = identify a single element or attribute
+
+9. Xpath 				= = = = = = = note/to[1] : get first <to> element insite <note> element
+
+10. <xs:restriction>	= = = = = = = define element with a restriction
+├── 11. <xs:pattern>		= = = = = = = as regular expression
+├── 12. <xs:enumeration>	= = = = = = = as enum, when you have some value as radio button.
 ```
+
+## 4. Locate
+### [Go Header](#front-end)
+```php
+FLOW 
+
+Templates 	: Use template path hints : <url>?templatehints=1 to define file template
+
+Layouts 	: Finding template file, then find layout in 
+----------------------------------------------------------------------------------------
+1. <current_theme_dir>/<Namespace>_<Module>/layout/
+
+2. <parent_theme(s)_dir>/<Namespace>_<Module>/layout/
+
+3. <module_dir>/view/frontend/layout/
+
+4. <module_dir>/view/base/layout/
+----------------------------------------------------------------------------------------
+
+Styles : 
+----------------------------------------------------------------------------------------
+1. Theme styles <current_theme_dir>/web/css/
+
+2. Module theme styles <current_theme_dir>/<Namespace>_<Module>/web/css/
+
+3. Parent theme styles <parent_theme_dir>/web/css/
+
+4. Parent theme Module styles <parent_theme_dir>/<Namespace>_<Module>/web/css/
+
+5. Module styles for the frontend area <module_dir>/view/frontend/web/css/
+
+6. Module styles for the base area <module_dir>/view/base/web/css/
+----------------------------------------------------------------------------------------
+```
+
+## 5. Theme structure
+### 1. Magento theme structure
+```php
+app/design/frontend/<Vendor>/				: Custom Theme
+vendor/magento/theme-frontend-<theme_code>	: Composer
+```
+### 2. Theme Components 
+```php
+<theme_dir>/
+├── <Vendor>_<Module>/		: Module-specific styles, layouts, and templates.
+│	├── web/
+│	│	├── css/			: Module-specific styles (module are in the _module.less file, and styles for widgets are in _widgets.less)
+│	│	│	├── source/
+│	├── layout/				: Layout files which extend the default module or parent theme layouts. (override/base/ : default | override/<parent_theme>/ )
+│	│	├── override/
+│	├── templates/			: extend templates
+├── etc/
+├── i18n/ 					: .csv files with translations.
+├── media/					: theme preview 
+├── web/					: Static files
+│	├── css/
+│	│	├── source/ 		: except "source" sub-directory (Contain .less)
+│	├── fonts/				: theme fonts
+│	├── images/				: theme images
+│	├── js/					: theme javascript files
+├── composer.json 			: Describes the theme dependencies
+├── registration.php 		: Register 
+├── theme.xml 				: Declare
+```
+
+### 3. Theme files
+```php
+1. STATIC FILEs
+==================================================================
+<theme_dir>/
+├── media/
+├── web
+│	├── css/ (except the "source" sub-directory)
+│	├── fonts/
+│	├── images/
+│	├── js/
+==================================================================
+
+
+2. DYNAMIC FILEs
+==================================================================
+<theme_dir>/
+├── Magento_<module>/ 
+│	├── web/
+│	│	├── css/
+│	│	│	├── source/
+│	├── layout/
+│	│	├── override/
+│	├── templates/
+├── web/
+│	├── css/
+│	│	├── source/
+==================================================================
+```
+
 
 # Footer
 ### [Go Header](#front-end)
