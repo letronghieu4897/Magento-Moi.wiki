@@ -6,6 +6,7 @@
 	- **[3.XSD : XML Schema Definition.](#3-xsd)**
 	- **[4.Locate : Templates, Layouts, styles](#4-locate)**
 	- **[5.Theme structure](#5-theme-structure)**
+	- **[6.Theme inheritance](#6-theme-inheritance)**
 *********
 
 ## 1. Storefront Theme
@@ -705,6 +706,21 @@ vendor/magento/theme-frontend-<theme_code>	: Composer
 ==================================================================
 ```
 
+## 6. Theme inheritance
+### [Go Header](#front-end)
+```php
+1. Set parent theme 		: In theme.xml  ( <parent> -------- </parent> )
+
+2. Override view.xml		: etc/view.xml
+
+3. Override Static assets 	: /web/
+
+4. Override templates 		: module template ( /<Module_Template>/template/... ) EXAMPLE : Magento_Checkout/template/cart/minicart.phtml 
+
+5. Extend layouts 			: Unlike templates or images, Layout not only override also can be extended : .../layout/...
+
+6. Override layouts 		: .../layout/override/...
+```
 
 # Footer
 ### [Go Header](#front-end)
