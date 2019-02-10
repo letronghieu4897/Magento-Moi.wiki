@@ -7,6 +7,8 @@
 	- **[4.Locate : Templates, Layouts, styles](#4-locate)**
 	- **[5.Theme structure](#5-theme-structure)**
 	- **[6.Theme inheritance](#6-theme-inheritance)**
+	- **[7.Adding Custom Favicons](#7-adding-custom-favicons)**
+	- **[8.Configure images properties for a theme](#8-configure-images-properties-for-a-theme)**
 *********
 
 ## 1. Storefront Theme
@@ -721,6 +723,44 @@ vendor/magento/theme-frontend-<theme_code>	: Composer
 
 6. Override layouts 		: .../layout/override/...
 ```
+
+## 7. Adding Custom Favicons
+### [Go Header](#front-end)
+```php
+1. Insert image in 	: 	<your_theme_dir>/Magento_Theme/web 
+
+2. Create 			: 	<your_theme_dir>/Magento_Theme/layout/default_head_blocks.xml
+
+3. Clear cache browser, pub/static and var (Except file .htaccess)
+```
+```xml
+default_head_blocks.xml
+
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <head>
+        <link src="Magento_Theme::favicon-32x32.png" rel="icon" sizes="32x32" />
+    </head>
+</page>
+```
+
+## 8. Configure images properties for a theme
+### [Go Header](#front-end)
+```php
+Stored in ../etc/view.xml
+```
+
+### Types of image in magento 2
+
+**1. Base**
+![Base](https://www.ostraining.com/cdn/images/magento/images/base-image.png)
+
+**2. Thumbnail**
+![Thumbnail](https://www.ostraining.com/cdn/images/magento/images/thumbnail-images.png)
+**3. Small**
+![Small](https://www.ostraining.com/cdn/images/magento/images/small-image.png)
+
+**4. Swatch**
+![Swatch](https://www.ostraining.com/cdn/images/magento/images/swatch-images-magento.png)
 
 # Footer
 ### [Go Header](#front-end)
