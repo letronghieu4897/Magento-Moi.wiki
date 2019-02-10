@@ -9,6 +9,8 @@
 	- **[6.Theme inheritance](#6-theme-inheritance)**
 	- **[7.Adding Custom Favicons](#7-adding-custom-favicons)**
 	- **[8.Configure images properties for a theme](#8-configure-images-properties-for-a-theme)**
+	- **[9.Configure product video options](#9-configure-product-video-options)**
+
 *********
 
 ## 1. Storefront Theme
@@ -761,6 +763,26 @@ Stored in ../etc/view.xml
 
 **4. Swatch**
 ![Swatch](https://www.ostraining.com/cdn/images/magento/images/swatch-images-magento.png)
+
+
+## 9. Configure product video options
+### [Go Header](#front-end)
+```xml 
+Config.xml 
+====================================================================================
+
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <catalog>
+            <product_video>
+                <play_if_base>1</play_if_base>					: Play automatically on page load.	|
+                <show_related>1</show_related>					: Display related videos.			|	Default is 0
+                <video_auto_restart>1</video_auto_restart>		: Auto re-play video.				|
+            </product_video>
+        </catalog>
+    </default>
+</config>
+```
 
 # Footer
 ### [Go Header](#front-end)
