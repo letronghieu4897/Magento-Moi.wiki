@@ -749,6 +749,8 @@ default_head_blocks.xml
 ### [Go Header](#front-end)
 ```php
 Stored in ../etc/view.xml
+
+php <magento install dir>/bin/magento catalog:images:resize
 ```
 
 ### Types of image in magento 2
