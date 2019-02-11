@@ -10,6 +10,7 @@
 	- **[7.Adding Custom Favicons](#7-adding-custom-favicons)**
 	- **[8.Configure images properties for a theme](#8-configure-images-properties-for-a-theme)**
 	- **[9.Configure product video options](#9-configure-product-video-options)**
+	- **[10.JavaScript Bundling](#10-javaScript-bundling)**
 
 *********
 
@@ -784,6 +785,54 @@ Config.xml
         </catalog>
     </default>
 </config>
+```
+
+## 10. JavaScript Bundling
+### [Go Header](#front-end)
+
+### What is JavaScript Bundling 
+```php
+1. JS bundling is optimization technique : reduce number of requests for JS files. 
+
+2. Bundling : Merge a lot of JS files into few bundle files. And then downloading those bundles to each page 
+
+3. Because Sychrono, page rendering is blocked until all bundles finished downloading.
+
+4. Only working on Production mode
+
+5. Only enable using CLI
+```
+
+### Enable JavaScript bundling
+```bash 
+$ php bin/magento deploy:mode:set production						= switch to production mode
+	
+$  php -f bin/magento config:set dev/js/enable_js_bundling 1		= Enable JavaScript bundling
+
+$  php -f bin/magento config:set dev/js/minify_files 1				= Optimize bundling by minifying JavaScript files
+
+$  php -f bin/magento config:set dev/static/sign 1					= Enable cache busting on static file URLs. This ensures users get the latest version of the assets anytime they update
+```
+
+### Excluding files
+```php
+The <exclude> node in the etc/view.xml file			: Excluding from bundle process
+```
+
+### Setting bundle file size
+```php
+bundle_size 			: Should be at least 100kB
+
+### Fine tuning your theme
+```php
+- In etc/view.xml 
+
+- Identify which JavaScript files to bundle for theme:
+
+	1. Create a blank page with the layouts you would like to tune.
+	2. Compare the JavaScript files loaded in the pages with the JavaScript files in Magento.
+	3. Use the results of that comparison to build your exclude list.
+
 ```
 
 # Footer
