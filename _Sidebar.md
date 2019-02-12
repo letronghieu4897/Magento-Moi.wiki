@@ -16,6 +16,7 @@
 	- **[8.Configure images properties for a theme](https://github.com/letronghieu4897/Magento-Moi/wiki/Front-end#8-configure-images-properties-for-a-theme)**
 	- **[9.Configure product video options](https://github.com/letronghieu4897/Magento-Moi/wiki/Front-end#9-configure-product-video-options)**
 	- **[10.JavaScript Bundling](https://github.com/letronghieu4897/Magento-Moi/wiki/Front-end#10-javaScript-bundling)**
+
 [**V.Back-end**](https://github.com/letronghieu4897/Magento-Moi/wiki/Back-end) 
 
 [**VI.MAC**](https://github.com/letronghieu4897/Magento-Moi/wiki/MAC)
