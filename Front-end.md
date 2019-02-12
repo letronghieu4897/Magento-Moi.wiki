@@ -12,6 +12,8 @@
 	- **[9.Configure product video options](#9-configure-product-video-options)**
 	- **[10.JavaScript Bundling](#10-javaScript-bundling)**
 
+- **[1.Storefront Layout](#1-storefront-layout)**
+	- **[2.Layout instructions](#2-layout-instructions)**
 *********
 
 ## 1. Storefront Theme
@@ -834,6 +836,107 @@ bundle_size 			: Should be at least 100kB
 	3. Use the results of that comparison to build your exclude list.
 
 ```
+## 1. Storefront Layout
+### [Go Header](#front-end)
+```php
+=========================================================
+DEFINATION
+=========================================================
 
+1. Layout 		: represent structure of Page
+
+2. Container 	: represent the placeholders within page structure
+
+3. Block 		: represent UI controls or components within Container placeholders.
+```
+![Layout](https://devdocs.magento.com/common/images/layouts_block_containers_defn21.png)
+```php
+1. Layouts 		: Using XML to identifies all containers and blocks composing the page
+
+2. Containers	: Assign content structure to page. ===== left-column, main-column, header and footer... =====
+									
+3. Blocks		: Render the UI elements. Using templates to generate the HTML. ===== category list, a mini cart, product tags =====
+```
+### Basic Layout 
+```php
+1. <Magento_Theme_module_dir>/view/frontend/layout/default.xml 				: Define page layout 
+2. <Magento_Theme_module_dir>/view/frontend/layout/default_head_blocks.xml	: Define scripts, images...
+```
+
+### Layout file types : by role 
+```php
+1. Page layout 			: Declare PAGE, [XML], ===== two-column ... ===== <body>
+
+2. Page configuration	: Declare STRUCTURE, CONTENTS and META-information [XML] of page <html>, <head>, <body>
+
+3. Generic layout 		: Declare PAGE detailed STRUCTURE and CONTENTS <body> =====  Used for pages returned by AJAX requests, emails, HTML snippets, and so on =====
+```
+
+### Module and Theme layout files
+```php
+1. Base Layout (Module layout)
+	- Page configuration and generic layout files	: <module_dir>/view/frontend/layout
+	- Page layout 									: <module_dir>/view/frontend/page_layout
+
+2. Theme layouts
+	- Page configuration and generic layout files	: <theme_dir>/<Namespace>_<Module>/layout
+	- Page layout 									: <theme_dir>/<Namespace>_<Module>/page_layout
+```
+
+### Layout files processing
+```php
+1. Collect all layouts files
+
+2. Determines the sequence inherited themes
+
+3. Travelling from last ancestor to current
+	- Adds extending files
+	- Replaces overridden layout files
+
+4. Merges all layout files.
+```
+
+### Layout file validation
+```php
+1. Developer mode 				: validated in .xml and .xsd files. 
+
+2. Production or Default mode 	: validated in .xml and .xsd files. store log in var/log without throwing exception
+```
+
+## 2. Layout instructions
+### [Go Header](#front-end)
+
+### What's in this topic
+```php
+1. Two possible ways to customize page layout : 
+	- Changing layout files.
+	- Altering templates.
+
+2. Use it to
+	- Move a page element to another parent element.
+	- Add content.
+	- Remove a page element.
+```
+
+### Common layout instructions 
+```php
+1. <block>
+
+2. <container>
+
+3. before and after attributes
+
+4. <action>
+
+5. <referenceBlock> and <referenceContainer>
+
+6. <move>
+
+7. <remove>
+
+8. <update>
+
+9. <argument>
+```
 # Footer
 ### [Go Header](#front-end)
