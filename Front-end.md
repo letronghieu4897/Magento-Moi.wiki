@@ -920,23 +920,26 @@ DEFINATION
 
 ### Common layout instructions 
 ```php
-1. <block>
+1. <block>										: Defines a block. use template to generate HTML
+		
+2. <container>									: Structure without content, hold blocks or containers. Renders child elements
 
-2. <container>
+3. before and after attributes					: Set position of elements
 
-3. before and after attributes
+4. <action>										: Calls public methods on block API (Must be located inside <block>)
+	
+5. <referenceBlock> and <referenceContainer>	: Updates 
 
-4. <action>
+6. <move>										: set Block or Container as a child of another element.
 
-5. <referenceBlock> and <referenceContainer>
+7. <remove>										: Only remove static resources in <head> page. Removing blocks or Containers, use <remove> for <reference-->
+	
+8. <update> 									: Includes a certain layout file
 
-6. <move>
-
-7. <remove>
-
-8. <update>
-
-9. <argument>
+9. <argument>									: Pass an argument
 ```
+
+
+
 # Footer
 ### [Go Header](#front-end)
