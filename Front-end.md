@@ -14,6 +14,7 @@
 
 - **[1.Storefront Layout](#1-storefront-layout)**
 	- **[2.Layout instructions](#2-layout-instructions)**
+	- **[3.Layout file types](#3-layout-file-types)**
 *********
 
 ## 1. Storefront Theme
@@ -937,8 +938,49 @@ DEFINATION
 8. <update> 									: Includes a certain layout file
 
 9. <argument>									: Pass an argument
+
+10. <arguments>									: Is a required container for <argument> : Not have its own attribute
+```
+## 3. Layout file types
+### [Go Header](#front-end)
+
+### What's in this topic
+```php
+1. Page Layout 			: 
+
+2. Page Configuration	: 
+
+3. Generic layouts		: 
 ```
 
+### Page Layout
+```php
+1. <container>
+
+2. <referenceContainer>
+
+3. <move>
+
+4. <update>
+```
+
+```xml
+SAMPLE 
+<Magento_Theme_module_dir>/view/frontend/page_layout/2columns-left.xml
+================================================================================
+<layout xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_layout.xsd">
+    <update handle="1column"/>
+    <referenceContainer name="columns">
+        <container name="div.sidebar.main" htmlTag="div" htmlClass="sidebar sidebar-main" after="main">
+            <container name="sidebar.main" as="sidebar_main" label="Sidebar Main"/>
+        </container>
+        <container name="div.sidebar.additional" htmlTag="div" htmlClass="sidebar sidebar-additional" after="div.sidebar.main">
+            <container name="sidebar.additional" as="sidebar_additional" label="Sidebar Additional"/>
+        </container>
+    </referenceContainer>
+</layout>
+
+```
 
 
 # Footer
