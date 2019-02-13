@@ -1044,6 +1044,8 @@ EXAMPLE
 ### [Go Header](#front-end)
 
 ```php
+Page Configuration or Generic Layout
+
 <theme_dir>
  |__/<Namespace>_<Module>
    |__/layout
@@ -1062,6 +1064,15 @@ you need to add a layout file with the same name in your custom theme, such as:
 <theme_dir>/Magento_Catalog/layout/catalog_product_view.xml
 ```
 
+```php
+Page Layout
+
+<theme_dir>
+ |__/<Namespace>_<Module>
+   |__/page_layout
+     |--<layout1>.xml
+     |--<layout2>.xml
+```
 
 # Footer
 ### [Go Header](#front-end)
