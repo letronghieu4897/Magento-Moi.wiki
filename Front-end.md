@@ -15,6 +15,7 @@
 - **[1.Storefront Layout](#1-storefront-layout)**
 	- **[2.Layout instructions](#2-layout-instructions)**
 	- **[3.Layout file types](#3-layout-file-types)**
+	- **[4.Extend a layout](#4-extend-a-layout)**
 *********
 
 ## 1. Storefront Theme
@@ -980,6 +981,85 @@ SAMPLE
     </referenceContainer>
 </layout>
 
+```
+### Page Layout Declaration
+```php
+1. Module layout declarations	: <module_dir>/view/frontend/layouts.xml
+
+2. Theme layout declaration		: <theme_dir>/<Namespace>_<Module>/layouts.xml
+```
+```xml
+<Magento_Theme_module_dir>/view/frontend/layouts.xml
+========================================================================
+<page_layouts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/PageLayout/etc/layouts.xsd">
+    <layout id="1column">
+        <label translate="true">1 column</label>
+    </layout>
+    <layout id="2columns-left">
+        <label translate="true">2 columns with left bar</label>
+    </layout>
+    <layout id="2columns-right">
+        <label translate="true">2 columns with right bar</label>
+    </layout>
+    <layout id="3columns">
+        <label translate="true">3 columns</label>
+    </layout>
+</page_layouts>
+```
+
+### Page Configuration
+```php
+1. Module page configurations	: <module_dir>/view/frontend/layout
+
+2. Theme page configurations	: <theme_dir>/<Namespace>_<Module>/layout
+```
+
+```php
+===Page Configuration=== use to add content to wireframe defined in ===Page Layout===
+```
+
+### Generic Layout
+```php
+1. Module generic layouts	: <module_dir>/view/frontend/layout
+
+2. Theme generic layouts	: <theme_dir>/<Namespace>_<Module>/layout
+```
+
+```php
+Generic layouts define the contents and detailed structure inside the <body> section of the HTML page markup.
+```
+```xml
+EXAMPLE
+====================================================================================================
+<layout xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/layout_generic.xsd">
+    <update handle="formkey"/>
+    <update handle="adminhtml_googleshopping_types_block"/>
+    <container name="root">
+        <block class="Magento\Backend\Block\Widget\Grid\Container" name="googleshopping.types.container" template="Magento_Backend::widget/grid/container/empty.phtml"/>
+    </container>
+</layout>
+```
+
+## 4. Extend a layout
+### [Go Header](#front-end)
+
+```php
+<theme_dir>
+ |__/<Namespace>_<Module>
+   |__/layout
+     |--<layout1>.xml
+     |--<layout2>.xml
+```
+```php
+EXAMPLE
+
+For example, to customize the layout defined in 
+
+<Magento_Catalog_module_dir>/view/frontend/layout/catalog_product_view.xml,
+ 
+you need to add a layout file with the same name in your custom theme, such as:
+
+<theme_dir>/Magento_Catalog/layout/catalog_product_view.xml
 ```
 
 
