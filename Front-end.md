@@ -16,6 +16,7 @@
 	- **[2.Layout instructions](#2-layout-instructions)**
 	- **[3.Layout file types](#3-layout-file-types)**
 	- **[4.Extend a layout](#4-extend-a-layout)**
+	- **[5.Override a layout](#5-override-a-layout)**
 *********
 
 ## 1. Storefront Theme
@@ -1044,6 +1045,9 @@ EXAMPLE
 ### [Go Header](#front-end)
 
 ```php
+Extending when amount of customization is SMALL
+```
+```php
 Page Configuration or Generic Layout
 
 <theme_dir>
@@ -1073,6 +1077,41 @@ Page Layout
      |--<layout1>.xml
      |--<layout2>.xml
 ```
+### Processing extending layouts
+```php
+1. Load layout handle, layout instructions
+2. Appends to the result
+```
 
+## 5. Override a layout
+### [Go Header](#front-end)
+
+```php
+Overrding when amount of customizations is LARGE
+```
+
+### Override Base layouts
+```php
+<theme_dir>
+  |__/<Namespace_Module>
+    |__/layout
+      |__/override
+         |__/base
+           |--<layout1>.xml
+           |--<layout2>.xml
+```
+
+### Override Theme layouts\
+```php
+<theme_dir>
+  |__/<Namespace_Module>
+    |__/layout
+      |__/override
+         |__/theme
+            |__/<Parent_Vendor>
+               |__/<parent_theme>
+                  |--<layout1>.xml
+                  |--<layout2>.xml
+```
 # Footer
 ### [Go Header](#front-end)
