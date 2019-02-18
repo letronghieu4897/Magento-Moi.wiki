@@ -141,7 +141,7 @@ AFTER INSTALL=============================================================
 
 ### 9.Disable 
 ```php
-1. SElinux : /var/selinux/config
+1. SElinux : /etc/selinux/config
 	- change enforcing -> disable 
 	- check : sestatus
 
