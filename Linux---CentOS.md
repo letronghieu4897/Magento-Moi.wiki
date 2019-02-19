@@ -123,7 +123,7 @@ AFTER INSTALL=============================================================
 
 sudo grep 'temporary password' /var/log/mysqld.log		: Check password of root user
 
-1. Change validate for password
+1. Change validate for password [NOTE**********] [Because magento don't understand special letter]
 	- SHOW VARIABLES LIKE 'validate_password%'; [In mysql]
 	- SET GLOBAL validate_pa...... = 0; [disbale]
 
