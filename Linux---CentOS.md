@@ -15,7 +15,11 @@
 	- **[10.Fix 403](#10-fix-403)**
 	- **[11.Fix Session](#11-fix-session)**
 	- **[12.Install Sample Data](#12-install-sample-data)**
-	- **[11.Fix Session](#11-fix-session)**
+	- **[13.Magento access key](#13-magento-access-key)**
+	- **[14.Code](#14-code)**
+	- **[15.Error](#15-error-invalid-security-or-form-key-please-refresh-the-page)** 
+	- **[16.Install Samba](#16-install-samba)**
+
 
 - **[2.Permission](#2-permission)**
 *****
@@ -264,7 +268,7 @@ Exception #0 (Exception): Warning: SessionHandler::read(): open(/var/lib/php/ses
 ```bash
 $ php72 <your Magento install dir>/bin/magento sampledata:deploy
 ```
-### 13. Create account Magento to get access key
+### 13. Magento access key
 
 ### 14. Code 
 ```php 
@@ -310,6 +314,10 @@ location ~ ^/setup/index.php {
 $ sudo vim /etc/opt/remi/php72/php.ini
 
 INSERT max_input_vars = 5000
+
+
+### 16. Install Samba
+
 
 ## 2. Permission
 ### 1. Read permission 
