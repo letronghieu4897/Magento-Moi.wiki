@@ -3,6 +3,20 @@
 ### [Go Footer](#footer)
 
 - **[1.Setup Server](#1-setup-server)**
+	- **[1.Boot firmware](#1-boot-firmware)**
+	- **[2.Virtual Machine](#2-virtual-machine)**
+	- **[3.Network and Setup Tools](#3-network-and-setup-tools)**
+	- **[4.Install nginx](#4-install-nginx)**
+	- **[5.Install php72](#5-install-php72)**
+	- **[6.Install Magento](#6-install-magento)**
+	- **[7.Install Mysql](#7-install-mysql)**
+	- **[8.Config Ngix](#8-config-ngix)**
+	- **[9.Disable](#9-disable)**
+	- **[10.Fix 403](#10-fix-403)**
+	- **[11.Fix Session](#11-fix-session)**
+	- **[12.Install Sample Data](#12-install-sample-data)**
+	- **[11.Fix Session](#11-fix-session)**
+
 - **[2.Permission](#2-permission)**
 *****
 
@@ -136,34 +150,76 @@ Or	- sudo yum install php72-php-<extension>
 ```
 
 ### [7. Install Mysql](https://www.tecmint.com/install-latest-mysql-on-rhel-centos-and-fedora/)
-```php
-BEFORE INSTALL=============================================================
+```bash
+- $ wget http://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm
 
-1. wget https://repo.mysql.com/mysql80-community-release-el7-1.noarch.rpm
+- $ yum -y localinstall mysql57-community-release-el7-7.noarch.rpm
+	IF your server is having other mysql community cause conflic. 
+	RUN 
+	$ yum list installed | grep mysql 	: TO show list <name>, remove all list.
 
-2. yum localinstall mysql80-community-release-el7-1.noarch.rpm
+	$ sudo yum remove <name>
 
-3. yum repolist enabled | grep "mysql.*-community.*"
+- $ yum -y install mysql-community-server 
 
-4. yum install mysql-community-server
+- $ service mysqld start
 
-5. yum-config-manager --disable mysql57-community
+- $ mysql --version
 
-6. systemctl start mysqld.
+- $ grep 'temporary password' /var/log/mysqld.log 		: Check password default of Root
 
-AFTER INSTALL=============================================================
+- $ mysql -u root -p 				: Login into mysql by Root password got above.
 
-sudo grep 'temporary password' /var/log/mysqld.log		: Check password of root user
+- mysql> SHOW VARIABLES LIKE 'validate_password%';	
 
-1. Change validate for password [NOTE**********] [Because magento don't understand special letter]
-	- SHOW VARIABLES LIKE 'validate_password%'; [In mysql]
-	- SET GLOBAL validate_pa...... = 0; [disbale]
+- mysql> SET GLOBAL <name column>= <value> 	: Change value you want apply. 
 
-2. Create account for database 
-	- ALTER USER 'hieu'@'localhost' IDENTIFIED WITH mysql_native_password by '<password>';
-	- GRANT ALL PRIVILEGES ON <'database'>.<'table'> TO 'hieu'@'localhost';
+	EXAMPLE 
+	+--------------------------------------+--------+
+	| Variable_name                        | Value  |
+	+--------------------------------------+--------+
+	| validate_password_check_user_name    | OFF    |
+	| validate_password_dictionary_file    |        |
+	| validate_password_length             | 8      |
+	| validate_password_mixed_case_count   | 1      |
+	| validate_password_number_count       | 1      |
+	| validate_password_policy             | MEDIUM |
+	| validate_password_special_char_count | 1      |
+	+--------------------------------------+--------+
 
-3. CREATE DATABASE <name_database>;
+	mysql> SET GLOBAL validate_password_length = 4;
+	mysql> SET GLOBAL validate_password_special_char_count = 0;
+	mysql> SET GLOBAL validate_password_policy = 0;
+
+- $ mysql_secure_installation 	: Change password of Root default.
+
+- $ mysql -u root -p 
+	<password>
+
+- mysql> CREATE USER '<USER>'@'localhost' IDENTIFIED BY 'password';
+
+- mysql> CREATE DATABASE <name>; (Not qoute)
+
+- mysql> GRANT ALL PRIVILEGES ON <database>.<table> TO '<USER>'@'localhost';
+	 GRANT ALL PRIVILEGES ON hieu.* TO '<USER>'@'localhost';
+
+- mysql> exit;
+
+- DUMP DATABASE YOU NEED AND PASTE FILE INTO SERVER.
+	Go to folder contain file .sql you dumpped
+
+- IF you DUMP on server 
+- $ mysqldump -u username -p database_name > data-dump.sql
+	EXAMPLE
+	$ mysqldump -u hieu -p hieu > Magento_CE_2_Hieu_Training.sql 
+
+- AND IMPORT
+- $ mysql -u username -p new_database < data-dump.sql
+	EXAMPLE
+	$ mysql -u hieu -p hieu < Magento_CE_2_Hieu_Training.sql
+
+DONE
+====================================================================================================
 ```
 
 ### 8. Config Ngix 
@@ -173,7 +229,7 @@ sudo grep 'temporary password' /var/log/mysqld.log		: Check password of root use
 2. Set permission for folder /var/log/nginx to user 'hieu' 
 ```
 
-### 9.Disable 
+### 9. Disable 
 ```php
 1. SElinux : /etc/selinux/config
 	- change enforcing -> disable 
