@@ -76,6 +76,23 @@
 2. yum -y install nginx 
 3. start nginx : systemctl start nginx
 4. ON BOOT : systemctl enable nginx
+
+$ sudo vim /etc/nginx/conf.d/<name>.conf
+
+	INSERT
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+ upstream fastcgi_backend {
+     server  127.0.0.1:9000;
+ }
+
+ server {
+
+     listen 80;
+     server_name <www.caomoi.local>;
+     set $MAGE_ROOT /usr/share/nginx/html/<caomoi>;
+     include /usr/share/nginx/html/<caomoi>/nginx.conf.sample;
+ }
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
 ```
 
 ### 5. Install php72
