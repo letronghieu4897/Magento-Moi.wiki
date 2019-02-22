@@ -314,10 +314,44 @@ location ~ ^/setup/index.php {
 $ sudo vim /etc/opt/remi/php72/php.ini
 
 INSERT max_input_vars = 5000
-
+```
 
 ### 16. Install Samba
+```php
+$ yum install samba samba-client samba-common
 
+$ groupadd smbgrp
+
+$ usermod hieu -aG smbgrp
+
+$ smbpasswd -a hieu
+
+$ mkdir -p /srv/samba/secure
+$ chmod -R 0770 /srv/samba/secure
+$ chown -R root:smbgrp /srv/samba/secure
+$ chcon -t samba_share_t /srv/samba/secure
+
+$ vim etc/samba/smb.conf
+
+	INSERT 
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+[Secure]
+	comment = Secure File Server Share
+	path =  /usr/share/nginx/html 			 : FOLDER SHARE ON SERVER
+	valid users = @smbgrp
+	guest ok = no
+	writable = yes
+	browsable = yes
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+
+$ testparm
+
+$ systemctl restart smb.service
+$ systemctl restart nmb.service
+
+$ systemctl enable smb.service
+$ systemctl enable nmb.service
+```
 
 ## 2. Permission
 ### 1. Read permission 
