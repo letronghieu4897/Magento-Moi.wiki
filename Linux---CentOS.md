@@ -159,15 +159,16 @@ Or	- sudo yum install php72-php-<extension>
 ```
 ### 6. Install Magento 
 ```php
-1. install composer : yum install composer 
-2. install magento by composer 
+1. install composer : $ yum install composer 
+
+2. $ composer create-project --repository=https://repo.magento.com/ magento/project-community-edition </usr/share/nginx/html>
 3. set permission or change user for folder place to install source magento 
-	- chown -R <user>.<group> <path_source>
+	- $ chown -R <user>.<group> <path_source>
 4. Install missing extension for php
-	- sudo yum install php-<extension>
-	- sudo yum install php72-php-<extension>
+	- $ sudo yum install php-<extension>
+	- $ sudo yum install php72-php-<extension>
 	- Support 
-		- yum search php-<extension>
+		- $ yum search php-<extension>
 ```
 
 ### [7. Install Mysql](https://www.tecmint.com/install-latest-mysql-on-rhel-centos-and-fedora/)
@@ -286,7 +287,10 @@ Exception #0 (Exception): Warning: SessionHandler::read(): open(/var/lib/php/ses
 $ php72 <your Magento install dir>/bin/magento sampledata:deploy
 ```
 ### 13. Magento access key
-
+```php
+Username : 1679529cc737a958c2152053c5c66532 
+Password : bd0805bdf13e4dabc2d595f23fb800d8
+```
 ### 14. Code 
 ```php 
 $PATH : /etc/nginx/conf.d/<caomoi>.conf
