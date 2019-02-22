@@ -1,5 +1,21 @@
 [**I.Linux CentOS**](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS)
 - **[1. Setup Server](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#1-setup-server)**
+	- **[1.Boot firmware](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#1-boot-firmware)**
+	- **[2.Virtual Machine](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#2-virtual-machine)**
+	- **[3.Network and Setup Tools](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#3-network-and-setup-tools)**
+	- **[4.Install nginx](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#4-install-nginx)**
+	- **[5.Install php72](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#5-install-php72)**
+	- **[6.Install Magento](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#6-install-magento)**
+	- **[7.Install Mysql](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#7-install-mysql)**
+	- **[8.Config Ngix](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#8-config-ngix)**
+	- **[9.Disable](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#9-disable)**
+	- **[10.Fix 403](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#10-fix-403)**
+	- **[11.Fix Session](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#11-fix-session)**
+	- **[12.Install Sample Data](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#12-install-sample-data)**
+	- **[13.Magento access key](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#13-magento-access-key)**
+	- **[14.Code](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#14-code)**
+	- **[15.Error](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#15-error-invalid-security-or-form-key-please-refresh-the-page)** 
+	- **[16.Install Samba](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#16-install-samba)**
 
 [**II.System**](https://github.com/letronghieu4897/Magento-Moi/wiki/System) 
 
