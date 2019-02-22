@@ -82,6 +82,38 @@ INSTALL PHP72=============================================================
 
 3. /etc/opt/remi/php72/php.ini : Check file.
 
+4. open /etc/opt/remi/php72/php.ini
+	- Uncomment the cgi.fix_pathinfo line and change the value to 0.
+	- memory_limit = 2G
+ 	- max_execution_time = 1800
+ 	- zlib.output_compression = On
+	- session.save_path = "/var/lib/php/session"
+
+5. open /etc/opt/remi/php72/php-fpm.d/www.conf
+	-  user = nginx
+ 	- group = nginx
+ 	- listen = /run/php-fpm/php-fpm.sock
+	- listen.owner = nginx
+ 	- listen.group = nginx
+	- listen.mode = 0660
+	- env[HOSTNAME] = $HOSTNAME
+ 	- env[PATH] = /usr/local/bin:/usr/bin:/bin
+ 	- env[TMP] = /tmp
+ 	- env[TMPDIR] = /tmp
+ 	- env[TEMP] = /tmp
+
+6. 
+	- mkdir -p /var/lib/php/session/
+	- chown -R nginx:nginx /var/lib/php/
+
+7. 
+	- mkdir -p /run/php-fpm/
+	- chown -R nginx:nginx /run/php-fpm/
+
+8. 
+	- systemctl start php-fpm
+	- systemctl enable php-fpm
+
 AFTER INSTALL=============================================================
 
 1. Install missing extension 
