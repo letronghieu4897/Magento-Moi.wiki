@@ -267,6 +267,8 @@ DONE
 
 - In nginx.conf.sample [In root of source magento]
 	- change fast_pass fastcgi_backend=
+
+- $ sudo chmod -R 755 /usr/share/nginx/html
 ```
 
 ### 11. Fix Session 
