@@ -16,6 +16,7 @@
 	- **[14.Code](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#14-code)**
 	- **[15.Error](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#15-error-invalid-security-or-form-key-please-refresh-the-page)** 
 	- **[16.Install Samba](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#16-install-samba)**
+	- **[17.Base Url](https://github.com/letronghieu4897/Magento-Moi/wiki/Linux---CentOS#17-base-url)**
 
 [**II.System**](https://github.com/letronghieu4897/Magento-Moi/wiki/System) 
 
