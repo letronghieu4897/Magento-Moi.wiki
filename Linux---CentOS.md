@@ -261,7 +261,11 @@ DONE
 ``` 
 ### 10. Fix 403 
 ```php
-- In nginx.conf.sample : INSERT <fastcgi_split_path_info ^(/update/index.php)(/.+)$;>
+- In nginx.conf.sample :  (Navigation, side-menu ...) access denied
+	INSERT  
+		fastcgi_split_path_info ^(/update/index.php)(/.+)$;
+			Or
+		fastcgi_split_path_info ^(.+?\.php)(/.*)$;
 
 - In www.conf of nginx add upstream fastcgi_backend { server 127.0.0.1:9000;}
 
