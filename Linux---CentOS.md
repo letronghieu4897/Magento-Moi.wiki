@@ -19,6 +19,7 @@
 	- **[14.Code](#14-code)**
 	- **[15.Error](#15-error-invalid-security-or-form-key-please-refresh-the-page)** 
 	- **[16.Install Samba](#16-install-samba)**
+	- **[17.Base Url](#17-base-url)**
 
 
 - **[2.Permission](#2-permission)**
@@ -390,6 +391,16 @@ $ systemctl enable smb.service
 $ systemctl enable nmb.service
 ```
 
+## 17. Base Url
+```php
+- $ php bin/magento setup:store-config:set --base-url="http://localhost:8080/"
+
+- $ php bin/magento setup:store-config:set --base-url-secure="https://localhost:8080/"
+
+- $ php bin/magento cache:flush
+
+```
+
 ## 2. Permission
 ### 1. Read permission 
 
@@ -415,5 +426,9 @@ user  	: 7		= 	4 + 2 + 1 	= rwe
 group 	: 5		= 	4 + 1		= r-e
 other 	: 5		=	4 + 1		= r-e
 ```
+
+
+
+
 # Footer
 ### [Go Header](#linux-server)
