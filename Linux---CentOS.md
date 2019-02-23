@@ -162,6 +162,10 @@ Or	- $ sudo yum install php72-php-<extension>
 	- $ sudo yum install php72-php-bcmath
 	- $ sudo yum install php72-php-intl
 	- $ sudo yum install php72-php-zip
+
+3. Set permission
+
+	- $ sudo chown -R hieu.hieu /var/opt/remi/php72/lib/php
 ```
 ### 6. Install Magento 
 ```php
