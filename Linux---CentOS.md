@@ -152,10 +152,16 @@ INSTALL PHP72=============================================================
 AFTER INSTALL=============================================================
 
 1. Install missing extension 
-	- sudo yum search php-<extension>
-	- sudo yum install php-<extension>
-Or	- sudo yum install php72-php-<extension>
+	- $ sudo yum search php-<extension>
+	- $ sudo yum install php-<extension>
+Or	- $ sudo yum install php72-php-<extension>
 
+
+2. Some extension you need on Magento 2.3
+
+	- $ sudo yum install php72-php-bcmath
+	- $ sudo yum install php72-php-intl
+	- $ sudo yum install php72-php-zip
 ```
 ### 6. Install Magento 
 ```php
