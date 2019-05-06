@@ -223,6 +223,7 @@ Or	- $ sudo yum install php72-php-<extension>
 	mysql> SET GLOBAL validate_password_length = 4;
 	mysql> SET GLOBAL validate_password_special_char_count = 0;
 	mysql> SET GLOBAL validate_password_policy = 0;
+	mysql > ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass'; (Change default password of Root) 
 
 - $ mysql_secure_installation 	: Change password of Root default.
 
